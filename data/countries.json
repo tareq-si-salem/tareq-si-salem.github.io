@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01T22:34:28Z",
+  "updated": "2026-12-03T03:46:08Z",
   "days": 30,
-  "total": 110,
+  "total": 100,
   "mode": "auto",
   "threshold": 100,
   "enabled": true,
   "countries": {
     "CN": 40,
-    "FR": 40,
+    "FR": 30,
     "DE": 20,
     "NL": 10
   }
